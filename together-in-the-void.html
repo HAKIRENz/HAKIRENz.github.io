@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Together in the Void — Game Design Case Study by Sorawit Wanitworanan">
+  <title>Together in the Void — Game Design Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Back to portfolio home">
+      <span class="brand-mark">SW</span>
+      <span class="brand-text">PORTFOLIO</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Case study navigation">
+      <a href="#overview">Overview</a>
+      <a href="#puzzles">Puzzles</a>
+      <a href="#iteration">Iteration</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="gd-case-main">
+    <section class="gd-case-hero" id="overview">
+      <a class="case-back" href="index.html#projects">← BACK TO PROJECTS</a>
+
+      <div class="gd-case-hero-grid">
+        <div>
+          <p class="case-kicker">GAME DESIGN CASE STUDY / SENIOR THESIS</p>
+          <h1>TOGETHER<br>IN THE VOID</h1>
+          <p class="gd-case-intro">
+            A 3D two-player co-op puzzle platformer designed around
+            <strong>communication, trust, and complementary responsibilities.</strong>
+          </p>
+        </div>
+        <div class="gd-case-logo">
+          <img src="assets/together-logo-v2.png" alt="Together in the Void logo">
+        </div>
+      </div>
+
+      <div class="gd-case-meta">
+        <div><span>ROLE</span><strong>Game Designer / Level Designer</strong></div>
+        <div><span>TEAM</span><strong>6 Members</strong></div>
+        <div><span>ENGINE</span><strong>Unity3D</strong></div>
+        <div><span>PLATFORM</span><strong>PC / Windows</strong></div>
+        <div><span>YEAR</span><strong>2025–2026</strong></div>
+      </div>
+
+      <div class="gd-case-links">
+        <a class="button primary" href="https://docs.google.com/document/d/1bbKnic7xOXbynQnQeh-ktkGeN4GhaTr7evIbrFWTxDg/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Open Full GDD <span>↗</span></a>
+        <a class="button ghost" href="https://hakiren.itch.io/together-in-the-void" target="_blank" rel="noopener noreferrer">Play on itch.io <span>↗</span></a>
+        <a class="button ghost" href="https://www.youtube.com/watch?v=e-_nx0deeGo" target="_blank" rel="noopener noreferrer">Watch Gameplay <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="gd-case-section">
+      <div class="gd-case-number">01 / DESIGN THESIS</div>
+      <div class="gd-thesis-layout">
+        <div>
+          <p class="gd-case-big-question">“How do we make both players feel necessary?”</p>
+        </div>
+        <div class="gd-case-copy">
+          <p>
+            The central design rule was that cooperation should be part of the puzzle itself.
+            Players need to communicate, divide responsibilities, and coordinate actions to progress.
+          </p>
+          <p>
+            This led to two pillars: <strong>Mandatory Cooperation</strong> and
+            <strong>Evolving Complexity</strong> — puzzles begin with readable physical interactions
+            before combining more advanced character abilities later in the game.
+          </p>
+        </div>
+      </div>
+
+      <div class="gd-pillar-grid">
+        <article>
+          <span>01</span>
+          <h2>MANDATORY COOPERATION</h2>
+          <p>
+            No obstacle should be solved by one player alone. Switches, movement,
+            timing, and environmental mechanisms are arranged so both players contribute.
+          </p>
+        </article>
+        <article>
+          <span>02</span>
+          <h2>EVOLVING COMPLEXITY</h2>
+          <p>
+            The learning curve starts with cooperative physics, then expands into
+            Time Freeze + Portal combinations and faster execution challenges.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gd-case-section">
+      <div class="gd-case-number">02 / CORE LOOP</div>
+      <h2 class="gd-case-heading">THE PLAYER THINKS TOGETHER BEFORE MOVING TOGETHER.</h2>
+
+      <div class="gd-loop-flow">
+        <div><span>01</span><strong>START LEVEL</strong><small>Read the space</small></div>
+        <i>→</i>
+        <div><span>02</span><strong>ANALYZE & PLAN</strong><small>Observe + communicate</small></div>
+        <i>→</i>
+        <div><span>03</span><strong>TRIAL & ERROR</strong><small>Execute the plan</small></div>
+        <i>→</i>
+        <div><span>04</span><strong>CHECKPOINT</strong><small>Lock in progress</small></div>
+        <i>→</i>
+        <div><span>05</span><strong>CLIMAX PUZZLE</strong><small>Combine learned skills</small></div>
+        <i>→</i>
+        <div><span>06</span><strong>NEXT LEVEL</strong><small>Progress together</small></div>
+      </div>
+    </section>
+
+    <section class="gd-case-section">
+      <div class="gd-case-number">03 / LEVEL PROGRESSION</div>
+
+      <div class="gd-map-showcase">
+        <div class="gd-map-copy">
+          <span>CHAPTER 01</span>
+          <h2>COOPERATIVE PHYSICS FIRST.</h2>
+          <p>
+            Before special powers are introduced, the first chapter teaches the language of co-op:
+            waiting for your partner, controlling space for them, reading state changes,
+            and coordinating timing.
+          </p>
+        </div>
+        <figure>
+          <img src="assets/gdd-level01-map.png" alt="Annotated Chapter 1 level design map">
+          <figcaption>Chapter 1 annotated level flow and interaction map.</figcaption>
+        </figure>
+      </div>
+
+      <div class="gd-chapter-track">
+        <article>
+          <span>CH.01</span>
+          <h3>COOPERATIVE PHYSICS</h3>
+          <p>No powers. Build trust through pressure plates, moving platforms, levers, fans, timing and shared traversal.</p>
+        </article>
+        <article>
+          <span>CH.02</span>
+          <h3>ABILITY SYNERGY</h3>
+          <p>Lyra gains a 7-second Time Freeze while Bobby gains paired Portals. Puzzles now depend on combining both abilities.</p>
+        </article>
+        <article>
+          <span>CH.03</span>
+          <h3>ACTION PACING</h3>
+          <p>A continuous Slidezone shifts the emphasis toward execution, hazards, checkpoints and faster decision-making.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gd-case-section" id="puzzles">
+      <div class="gd-case-number">04 / SELECTED PUZZLES</div>
+      <h2 class="gd-case-heading">EACH PUZZLE TEACHES A DIFFERENT KIND OF COOPERATION.</h2>
+
+      <div class="gd-puzzle-grid">
+        <article class="gd-puzzle-card">
+          <img src="assets/gdd-first-step.png" alt="The First Step puzzle top-down view">
+          <div>
+            <span>PUZZLE 01 / BASIC INTERACTION</span>
+            <h3>THE FIRST STEP</h3>
+            <p>
+              Player A holds a pressure plate to connect moving platforms while Player B crosses.
+              Once across, B opens the route for A.
+            </p>
+            <small>Learning: “If we do not help each other, we cannot move forward.”</small>
+          </div>
+        </article>
+
+        <article class="gd-puzzle-card">
+          <img src="assets/gdd-conductor.png" alt="The Conductor puzzle top-down view">
+          <div>
+            <span>PUZZLE 05 / COMPLEX PATTERN</span>
+            <h3>THE CONDUCTOR</h3>
+            <p>
+              Three fans use alternating push / pull patterns. One player changes the pattern
+              according to the other player's position, then the roles swap.
+            </p>
+            <small>Learning: Plan ahead, react, and hand responsibility back to your partner.</small>
+          </div>
+        </article>
+
+        <article class="gd-puzzle-card">
+          <img src="assets/gdd-chapter2-train.png" alt="Chapter 2 train puzzle gameplay">
+          <div>
+            <span>CHAPTER 02 / ABILITY SYNERGY</span>
+            <h3>THE TRAIN</h3>
+            <p>
+              Bobby redirects the train through Portals while Lyra freezes it at the correct moment,
+              turning the moving train into a temporary traversal platform.
+            </p>
+            <small>Learning: Advanced communication and synchronized skill timing.</small>
+          </div>
+        </article>
+
+        <article class="gd-puzzle-card">
+          <img src="assets/mineral-oven-scene.png" alt="Mineral Oven gameplay screenshot">
+          <div>
+            <span>PUZZLE 04 / LOGIC + ABILITIES</span>
+            <h3>MINERAL OVEN</h3>
+            <p>
+              Players interpret a clue, identify the correct mineral symbols, and also place them
+              in the correct order. Passing requires both conditions, not just one.
+            </p>
+            <small>Learning: Read clues, validate multiple conditions, and coordinate both roles.</small>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gd-case-section" id="iteration">
+      <div class="gd-case-number">05 / PLAYTEST → ITERATION</div>
+      <h2 class="gd-case-heading">I USED PLAYTESTING TO REMOVE FRICTION, NOT JUST TO CHANGE DIFFICULTY.</h2>
+
+      <div class="gd-test-layout">
+        <div class="gd-test-chart">
+          <img src="assets/gdd-playtest-overall.png" alt="Playtest chart for overall fun and engagement">
+          <div class="gd-stat-row">
+            <div><strong>16</strong><span>responses</span></div>
+            <div><strong>87.5%</strong><span>rated overall fun 4–5</span></div>
+            <div><strong>87.5%</strong><span>rated puzzle challenge 4–5</span></div>
+          </div>
+        </div>
+
+        <div class="gd-iteration-list">
+          <article>
+            <span>01</span>
+            <div>
+              <h3>Movement pain point</h3>
+              <p>Early testers struggled with jump distance, so jump height / reach was adjusted to make traversal clearer and less frustrating.</p>
+            </div>
+          </article>
+          <article>
+            <span>02</span>
+            <div>
+              <h3>Bobby: Raycast → Projectile</h3>
+              <p>The skill was changed from a static straight-line interaction to a projectile so aiming required distance judgement and kept movement more active.</p>
+            </div>
+          </article>
+          <article>
+            <span>03</span>
+            <div>
+              <h3>Puzzle 03 camera trigger</h3>
+              <p>The camera no longer pans immediately when entering the zone; it waits until the first platform is stepped on, reducing an annoying interruption.</p>
+            </div>
+          </article>
+          <article>
+            <span>04</span>
+            <div>
+              <h3>Mineral Oven gained a second condition</h3>
+              <p>The original symbol-matching solution felt too easy, so ordering was added as another rule: both symbol and sequence must be correct.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="gd-iteration-visuals">
+        <figure>
+          <img src="assets/raycast-to-projectile-infographic.png" alt="Skill iteration infographic showing raycast before and projectile after">
+          <figcaption>Skill iteration: direct raycast before, projectile arc after.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/mineral-oven-iteration-scene.png" alt="Mineral Oven gameplay screenshot showing the puzzle area">
+          <figcaption>Mineral Oven gameplay view used alongside puzzle iteration notes.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="gd-case-section">
+      <div class="gd-case-number">06 / TAKEAWAY</div>
+      <div class="gd-thesis-layout">
+        <p class="gd-case-big-question">Co-op is strongest when the dependency itself feels fun.</p>
+        <div class="gd-case-copy">
+          <p>
+            Together in the Void taught me to evaluate a puzzle from both players' perspectives:
+            what each person understands, what each person is doing, and whether both are making meaningful decisions.
+          </p>
+          <p>
+            The biggest lesson was that adding more mechanics does not automatically create better cooperation.
+            Clear roles, readable feedback, pacing, and well-timed dependency matter more.
+          </p>
+        </div>
+      </div>
+
+      <div class="case-cta">
+        <a class="button primary" href="https://docs.google.com/document/d/1bbKnic7xOXbynQnQeh-ktkGeN4GhaTr7evIbrFWTxDg/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Open Full GDD <span>↗</span></a>
+        <a class="button ghost" href="https://hakiren.itch.io/together-in-the-void" target="_blank" rel="noopener noreferrer">Play on itch.io <span>↗</span></a>
+        <a class="button ghost" href="https://www.youtube.com/watch?v=e-_nx0deeGo" target="_blank" rel="noopener noreferrer">Watch Gameplay <span>↗</span></a>
+        <a class="button ghost" href="index.html#projects">Back to Projects</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> SORAWIT WANITWORANAN</span>
+    <span>GAME DESIGN PORTFOLIO</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

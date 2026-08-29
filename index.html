@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Game Design Portfolio — gameplay systems, level design, puzzle design and player experience." />
+  <title>Sorawit Wanitworanan — Game Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="#home" class="brand" aria-label="Home">
+      <span class="brand-mark">SW</span>
+      <span class="brand-text">PORTFOLIO</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="dot"></span> GAME DESIGN PORTFOLIO</p>
+
+          <div class="hero-identity">
+            <h1 class="hero-name">SORAWIT<br>WANITWORANAN</h1>
+            <p class="hero-role">GAME DESIGNER</p>
+          </div>
+
+          <p class="hero-tagline">
+            I DESIGN <span>PLAYABLE EXPERIENCES.</span>
+          </p>
+          <p class="hero-description">
+            Recent Game Design graduate focused on co-op puzzle experiences, gameplay systems,
+            and level design. I enjoy turning ideas into clear, playable mechanics and refining them
+            through rapid prototyping and hands-on playtesting.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects <span>↘</span></a>
+            <a class="button ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Game design process visual">
+          <div class="hud-card">
+            <div class="hud-top">
+              <span>DESIGN LOOP</span>
+              <span>01 — 04</span>
+            </div>
+            <div class="design-loop">
+              <div class="loop-item active">
+                <span class="loop-number">01</span>
+                <div>
+                  <strong>INTENT</strong>
+                  <small>What should the player feel?</small>
+                </div>
+              </div>
+              <div class="loop-line"></div>
+              <div class="loop-item">
+                <span class="loop-number">02</span>
+                <div>
+                  <strong>MECHANIC</strong>
+                  <small>Turn the idea into interaction.</small>
+                </div>
+              </div>
+              <div class="loop-line"></div>
+              <div class="loop-item">
+                <span class="loop-number">03</span>
+                <div>
+                  <strong>TEST</strong>
+                  <small>Observe, measure, iterate.</small>
+                </div>
+              </div>
+              <div class="loop-line"></div>
+              <div class="loop-item">
+                <span class="loop-number">04</span>
+                <div>
+                  <strong>REFINE</strong>
+                  <small>Improve clarity, pacing, and fun.</small>
+                </div>
+              </div>
+            </div>
+            <div class="hud-footer">
+              <span>PLAYER FIRST</span>
+              <span>ITERATE OFTEN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading reveal">
+        <span class="section-index">01</span>
+        <h2>ABOUT</h2>
+        <div class="heading-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-statement reveal">
+          <p>
+            I design co-op puzzles around <em>communication, shared responsibility,
+            and clear feedback</em> so both players always have a meaningful role.
+          </p>
+        </div>
+
+        <div class="about-detail reveal">
+          <div class="profile-photo-card">
+            <img src="profile-photo.jpg" alt="Portrait of Sorawit Wanitworanan">
+          </div>
+          <p>
+            I'm a Game Design graduate focused on co-op puzzle games — especially team
+            problem-solving, communication-driven mechanics, and clear visual cues that help both
+            players understand what to do.
+          </p>
+          <p>
+            I aim to create genuine teamwork, designing puzzles that require active
+            collaboration so neither player feels left out or simply carried through the experience.
+            Beyond puzzle design, I value rapid prototyping, thoughtful pacing, and hands-on
+            playtesting, using each iteration to make the gameplay clearer, smoother, and more satisfying.
+          </p>
+
+          <div class="quick-facts">
+            <div>
+              <span>FOCUS</span>
+              <strong>Game Design</strong>
+            </div>
+            <div>
+              <span>ENGINE</span>
+              <strong>Unity</strong>
+            </div>
+            <div>
+              <span>LOCATION</span>
+              <strong>Thailand</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-index">02</span>
+        <h2>SELECTED PROJECTS</h2>
+        <div class="heading-line"></div>
+      </div>
+
+      <div class="project-list">
+        <article class="gd-project reveal">
+          <div class="gd-project-topline">
+            <span>01 / SENIOR THESIS</span>
+            <span>2025–2026 · UNITY · 2 PLAYER CO-OP</span>
+          </div>
+
+          <div class="gd-project-title-row">
+            <div>
+              <p class="gd-project-kicker">CO-OP PUZZLE PLATFORMER</p>
+              <h3>TOGETHER IN THE VOID</h3>
+              <p class="gd-project-subtitle">
+                A game about two players learning to rely on each other through
+                communication, timing, and complementary puzzle interactions.
+              </p>
+            </div>
+
+            <div class="gd-role-card">
+              <span>MY ROLE</span>
+              <strong>GAME DESIGNER</strong>
+              <small>Level Design · Technical Art Support</small>
+            </div>
+          </div>
+
+          <div class="gd-project-cover">
+            <img class="gd-cover-bg" src="assets/together-cover-bg.png" alt="Together in the Void featured environment">
+
+            <div class="gd-cover-overlay" aria-hidden="true"></div>
+
+            <div class="gd-cover-brand">
+              <img src="assets/together-logo-v2.png" alt="Together in the Void logo">
+              <p>TRUST. COMMUNICATE. MOVE TOGETHER.</p>
+            </div>
+
+            <div class="gd-cover-meta">
+              <span>CO-OP PUZZLE PLATFORMER</span>
+              <span>2 PLAYERS</span>
+              <span>UNITY</span>
+            </div>
+
+            <div class="gd-cover-index">01 / FEATURED PROJECT</div>
+          </div>
+
+          <div class="gd-project-idea">
+            <div class="gd-thesis">
+              <span>DESIGN QUESTION</span>
+              <h4>How do we make both players feel necessary?</h4>
+              <p>
+                My design direction was built around mandatory cooperation:
+                progress should come from communication and coordinated actions,
+                not from one player solving everything while the other waits.
+              </p>
+            </div>
+
+            <div class="gd-pillars">
+              <article>
+                <span>01</span>
+                <h4>Mandatory Cooperation</h4>
+                <p>Obstacles require both players to open paths, control mechanisms, or act in sync.</p>
+              </article>
+              <article>
+                <span>02</span>
+                <h4>Evolving Complexity</h4>
+                <p>Start with cooperative physics, then layer Time Freeze, Portal interactions, and faster action challenges.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="gd-progression" aria-label="Game design progression">
+            <div>
+              <span>CH.01</span>
+              <strong>COOPERATIVE PHYSICS</strong>
+              <small>Pressure plates · Fans · Timing · Shared movement</small>
+            </div>
+            <div class="gd-progression-arrow">→</div>
+            <div>
+              <span>CH.02</span>
+              <strong>ABILITY SYNERGY</strong>
+              <small>Time Freeze + Portal · Combined puzzle logic</small>
+            </div>
+            <div class="gd-progression-arrow">→</div>
+            <div>
+              <span>CH.03</span>
+              <strong>ACTION PACING</strong>
+              <small>Slidezone · Hazards · Faster execution</small>
+            </div>
+          </div>
+
+          <div class="gd-project-bottom">
+            <div class="gd-project-facts">
+              <div><span>TEAM</span><strong>6 Members</strong></div>
+              <div><span>DESIGN FOCUS</span><strong>Co-op Puzzles · Level Flow · Playtesting</strong></div>
+              <div><span>PLATFORM</span><strong>PC / Windows</strong></div>
+            </div>
+
+            <nav class="gd-project-links" aria-label="Together in the Void project links">
+              <a class="gd-link-primary" href="together-in-the-void.html">Explore Case Study <b>↗</b></a>
+              <a href="https://docs.google.com/document/d/1bbKnic7xOXbynQnQeh-ktkGeN4GhaTr7evIbrFWTxDg/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Open GDD <b>↗</b></a>
+              <a href="https://hakiren.itch.io/together-in-the-void" target="_blank" rel="noopener noreferrer">Play on itch.io <b>↗</b></a>
+              <a href="https://www.youtube.com/watch?v=e-_nx0deeGo" target="_blank" rel="noopener noreferrer">Watch Gameplay <b>↗</b></a>
+            </nav>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-two">
+            <div class="visual-label">PROJECT 02 / PLACEHOLDER</div>
+            <div class="mechanic-diagram" aria-hidden="true">
+              <div class="node">PLAYER</div>
+              <span>→</span>
+              <div class="node emphasized">MECHANIC</div>
+              <span>→</span>
+              <div class="node">CHALLENGE</div>
+              <span>→</span>
+              <div class="node">FEEDBACK</div>
+            </div>
+            <span class="visual-caption">SYSTEM / INTERACTION LOOP</span>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span>SYSTEM DESIGN</span>
+              <span>PROTOTYPING</span>
+            </div>
+            <h3>GAMEPLAY SYSTEM STUDY</h3>
+            <p>
+              Use this slot for a mechanic-heavy project, prototype, boss encounter,
+              movement system, or a smaller design study.
+            </p>
+            <button class="project-link disabled" type="button" disabled>
+              DETAILS COMING SOON
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-three">
+            <div class="visual-label">PROJECT 03 / PLACEHOLDER</div>
+            <div class="pacing-diagram" aria-hidden="true">
+              <span style="--h:32%"></span>
+              <span style="--h:48%"></span>
+              <span style="--h:38%"></span>
+              <span style="--h:66%"></span>
+              <span style="--h:54%"></span>
+              <span style="--h:84%"></span>
+              <span style="--h:64%"></span>
+              <span style="--h:100%"></span>
+            </div>
+            <span class="visual-caption">PACING / DIFFICULTY CURVE</span>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span>LEVEL DESIGN</span>
+              <span>PLAYER EXPERIENCE</span>
+            </div>
+            <h3>LEVEL DESIGN STUDY</h3>
+            <p>
+              Ideal for a level breakdown: goal, constraints, critical path,
+              teach-test-twist structure, difficulty curve, and iteration notes.
+            </p>
+            <button class="project-link disabled" type="button" disabled>
+              DETAILS COMING SOON
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-heading reveal">
+        <span class="section-index">03</span>
+        <h2>SKILLS & TOOLS</h2>
+        <div class="heading-line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <span class="skill-number">A</span>
+          <h3>DESIGN</h3>
+          <ul>
+            <li>Gameplay Design</li>
+            <li>Level Design</li>
+            <li>Puzzle Design</li>
+            <li>Systems Design</li>
+            <li>Game Balancing</li>
+            <li>Player Guidance</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal">
+          <span class="skill-number">B</span>
+          <h3>PROCESS</h3>
+          <ul>
+            <li>Rapid Prototyping</li>
+            <li>Playtesting</li>
+            <li>Iteration</li>
+            <li>GDD / Documentation</li>
+            <li>Flow & Pacing</li>
+            <li>Team Collaboration</li>
+            <li>Technical Communication</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal">
+          <span class="skill-number">C</span>
+          <h3>TOOLS</h3>
+          <ul>
+            <li>Unity</li>
+            <li>Basic Programming Concepts</li>
+            <li>Git / Source Control</li>
+            <li>Figma</li>
+            <li>Canva</li>
+            <li>Office / Docs</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section philosophy">
+      <div class="quote reveal">
+        <span class="quote-mark">“</span>
+        <p>
+          Good game design is not just about adding more mechanics.
+          It is about making every interaction support the experience
+          you want the player to have.
+        </p>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-grid">
+        <div class="contact-heading reveal">
+          <span class="section-index">04</span>
+          <h2>LET'S MAKE<br><span>SOMETHING PLAYABLE.</span></h2>
+        </div>
+
+        <div class="contact-content reveal">
+          <p>
+            Currently seeking entry-level opportunities in Game Design or Level Design,
+            where I can contribute to gameplay, co-op puzzle design, prototyping,
+            and iterative playtesting as part of a collaborative team.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:sorawit.wanit@gmail.com">
+              <span>EMAIL</span>
+              <strong>sorawit.wanit@gmail.com</strong>
+              <b>↗</b>
+            </a>
+            <a href="#" aria-label="Portfolio link placeholder">
+              <span>PLAYABLE WORK</span>
+              <strong>Add itch.io / gameplay link later</strong>
+              <b>↗</b>
+            </a>
+            <a href="#" aria-label="Resume placeholder">
+              <span>RESUME</span>
+              <strong>Add Resume later</strong>
+              <b>↗</b>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> SORAWIT WANITWORANAN</span>
+    <span>DESIGNED FOR GAME DESIGN</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
