@@ -1339,29 +1339,53 @@ footer {
 }
 
 .gd-project-links a {
-  min-height: 56px;
-  padding: 0 14px;
+  min-height: 64px;
+  padding: 0 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 11.5px;
-  letter-spacing: .04em;
-  transition: color .2s ease, padding .2s ease;
+  color: #c7ccd3;
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: .025em;
+  background: rgba(255, 255, 255, 0.012);
+  transition:
+    color .2s ease,
+    background-color .2s ease,
+    padding .2s ease,
+    border-color .2s ease;
+}
+
+.gd-project-links a b {
+  font-size: 13px;
+  opacity: .78;
+  transition: transform .2s ease, opacity .2s ease, color .2s ease;
 }
 
 .gd-project-links a:nth-child(odd) {
   border-right: 1px solid var(--line);
 }
 
-.gd-project-links a:hover {
-  color: var(--text);
-  padding-left: 16px;
+.gd-project-links a:hover,
+.gd-project-links a:focus-visible {
+  color: var(--accent);
+  background: rgba(182, 255, 74, 0.055);
+  padding-left: 19px;
+  border-bottom-color: rgba(182, 255, 74, 0.28);
+}
+
+.gd-project-links a:hover b,
+.gd-project-links a:focus-visible b {
+  color: var(--accent);
+  opacity: 1;
+  transform: translate(2px, -2px);
 }
 
 .gd-project-links .gd-link-primary {
   color: var(--accent);
+  font-weight: 650;
+  background: rgba(182, 255, 74, 0.035);
 }
 
 /* ===== V11 case study ===== */
@@ -2019,5 +2043,468 @@ footer {
   .gd-cover-index {
     top: 15px;
     right: 16px;
+  }
+}
+
+
+/* ==========================================================
+   V21 — Skills cleanup + mobile polish
+   ========================================================== */
+
+.skill-group h3 {
+  margin-top: 0;
+}
+
+/* Tablet: keep layouts readable without excessive empty space */
+@media (max-width: 980px) {
+  .hero-grid {
+    gap: 44px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 520px;
+  }
+
+  .hud-card {
+    min-height: 0;
+  }
+
+  .gd-project-idea,
+  .gd-project-bottom {
+    gap: 34px;
+  }
+
+  .skills-grid {
+    gap: 0;
+  }
+
+  .skill-group h3 {
+    margin-top: 0;
+  }
+}
+
+/* Phone layout */
+@media (max-width: 720px) {
+  .site-header,
+  .section,
+  footer {
+    width: min(calc(100% - 28px), var(--max));
+  }
+
+  .site-header {
+    min-height: 68px;
+  }
+
+  .mobile-nav {
+    top: 68px;
+    padding: 14px;
+  }
+
+  .mobile-nav a {
+    padding: 12px 0;
+  }
+
+  .section {
+    padding: 68px 0;
+  }
+
+  .hero {
+    padding-top: 52px;
+  }
+
+  .hero-grid {
+    gap: 36px;
+  }
+
+  .hero-name {
+    font-size: clamp(44px, 13.5vw, 62px);
+    line-height: .92;
+    letter-spacing: -.045em;
+  }
+
+  .hero-role {
+    margin-top: 14px;
+    font-size: 16px;
+    letter-spacing: .11em;
+  }
+
+  .hero-tagline {
+    margin-top: 22px;
+    font-size: clamp(22px, 7vw, 30px);
+    line-height: 1.08;
+  }
+
+  .hero-description {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.72;
+  }
+
+  .hero-actions {
+    margin-top: 28px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: none;
+    justify-self: stretch;
+  }
+
+  .hud-card {
+    min-height: 0;
+    padding: 16px;
+  }
+
+  .design-loop {
+    padding: 20px 0;
+  }
+
+  .loop-item {
+    grid-template-columns: 40px 1fr;
+    gap: 10px;
+  }
+
+  .loop-line {
+    height: 24px;
+    margin-left: 19px;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+
+  .section-heading {
+    grid-template-columns: 30px auto;
+    gap: 12px;
+    margin-bottom: 34px;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(28px, 9vw, 38px);
+  }
+
+  .about-grid {
+    gap: 34px;
+  }
+
+  .about-statement p {
+    font-size: clamp(28px, 8.5vw, 38px);
+    line-height: 1.08;
+  }
+
+  .about-detail p {
+    font-size: 14px;
+  }
+
+  .profile-photo-card {
+    width: min(100%, 320px);
+    margin-bottom: 26px;
+  }
+
+  .quick-facts {
+    margin-top: 30px;
+  }
+
+  .gd-project {
+    padding-top: 22px;
+  }
+
+  .gd-project-topline {
+    gap: 8px;
+    font-size: 8px;
+    line-height: 1.6;
+  }
+
+  .gd-project-title-row {
+    margin-top: 24px;
+    gap: 22px;
+  }
+
+  .gd-project-title-row h3 {
+    font-size: clamp(38px, 12vw, 54px);
+    line-height: .94;
+  }
+
+  .gd-project-subtitle {
+    margin-top: 16px;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .gd-role-card {
+    padding: 16px 0 0;
+  }
+
+  .gd-role-card strong {
+    font-size: 19px;
+  }
+
+  .gd-project-cover {
+    margin-top: 28px;
+    min-height: 320px;
+  }
+
+  .gd-cover-bg {
+    min-height: 320px;
+  }
+
+  .gd-cover-brand {
+    left: 16px;
+    width: min(270px, 72%);
+  }
+
+  .gd-cover-brand p {
+    margin-top: 12px;
+    font-size: 7px;
+    line-height: 1.5;
+  }
+
+  .gd-cover-meta {
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+    gap: 6px;
+  }
+
+  .gd-cover-meta span {
+    padding: 6px 7px;
+    font-size: 7px;
+  }
+
+  .gd-cover-index {
+    top: 12px;
+    right: 12px;
+    font-size: 7px;
+  }
+
+  .gd-project-idea {
+    gap: 30px;
+    padding: 38px 0;
+  }
+
+  .gd-thesis h4 {
+    font-size: clamp(29px, 9vw, 38px);
+    line-height: 1.05;
+  }
+
+  .gd-thesis p {
+    margin-top: 16px;
+    font-size: 14px;
+  }
+
+  .gd-pillars article {
+    padding: 22px;
+  }
+
+  .gd-pillars h4 {
+    margin-top: 14px;
+  }
+
+  .gd-progression > div:not(.gd-progression-arrow) {
+    padding: 22px 18px;
+  }
+
+  /* Previous version rotated the whole arrow cell, which looked odd on phones. */
+  .gd-progression-arrow {
+    width: 100%;
+    min-height: 36px;
+    transform: none;
+    border-left: 0;
+    border-right: 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    font-size: 0;
+  }
+
+  .gd-progression-arrow::before {
+    content: "↓";
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .gd-project-bottom {
+    gap: 26px;
+    padding: 26px 0 30px;
+  }
+
+  .gd-project-facts {
+    gap: 0;
+  }
+
+  .gd-project-facts div {
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255,255,255,.07);
+  }
+
+  .gd-project-links a {
+    min-height: 58px;
+    padding: 0 14px;
+    font-size: 13px;
+  }
+
+  .project-list {
+    gap: 28px;
+  }
+
+  .project-card,
+  .project-card:not(.featured) {
+    min-height: 0;
+  }
+
+  .project-visual {
+    min-height: 250px;
+    padding: 18px;
+  }
+
+  .project-content {
+    padding: 26px 20px;
+  }
+
+  .project-content h3 {
+    font-size: clamp(28px, 9vw, 38px);
+  }
+
+  /* Skills become clean stacked groups instead of three huge desktop columns. */
+  .skills-grid {
+    border-top: 0;
+  }
+
+  .skill-group,
+  .skill-group:first-child {
+    padding: 24px 0;
+  }
+
+  .skill-group:first-child {
+    padding-top: 0;
+  }
+
+  .skill-group:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .skill-group h3 {
+    margin: 0 0 14px;
+    font-size: 22px;
+  }
+
+  .skill-group ul {
+    margin-top: 0;
+  }
+
+  .skill-group li {
+    padding: 9px 0;
+    font-size: 14px;
+  }
+
+  .philosophy {
+    padding-top: 58px;
+    padding-bottom: 58px;
+  }
+
+  .quote-mark {
+    font-size: 58px;
+  }
+
+  .quote p {
+    font-size: clamp(26px, 8vw, 36px);
+    line-height: 1.12;
+  }
+
+  .contact-heading h2 {
+    font-size: clamp(40px, 12vw, 58px);
+    line-height: .94;
+  }
+
+  .contact-content > p {
+    font-size: 14px;
+  }
+
+  .contact-links a {
+    min-height: 64px;
+  }
+
+  /* Case Study mobile */
+  .gd-case-hero {
+    padding: 48px 0 52px;
+  }
+
+  .gd-case-hero-grid {
+    gap: 32px;
+  }
+
+  .gd-case-hero h1 {
+    font-size: clamp(46px, 13vw, 64px);
+    line-height: .9;
+  }
+
+  .gd-case-intro {
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .gd-case-logo {
+    width: min(100%, 280px);
+    padding: 14px;
+  }
+
+  .gd-case-meta {
+    margin-top: 30px;
+  }
+
+  .gd-case-section {
+    padding: 58px 0;
+  }
+
+  .gd-puzzle-card img {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+
+  .gd-iteration-list article {
+    grid-template-columns: 32px 1fr;
+    gap: 12px;
+  }
+
+  .gd-iteration-visuals {
+    margin-top: 32px;
+    gap: 14px;
+  }
+}
+
+/* Extra-small phones */
+@media (max-width: 420px) {
+  .hero-name {
+    font-size: clamp(42px, 13vw, 54px);
+  }
+
+  .hero-role {
+    font-size: 14px;
+  }
+
+  .gd-project-cover {
+    min-height: 290px;
+  }
+
+  .gd-cover-bg {
+    min-height: 290px;
+  }
+
+  .gd-cover-brand {
+    width: 74%;
+  }
+
+  .gd-project-title-row h3 {
+    font-size: clamp(36px, 11.5vw, 48px);
+  }
+
+  .gd-project-links a {
+    min-height: 56px;
+  }
+
+  .contact-links a {
+    grid-template-columns: 1fr auto;
   }
 }
