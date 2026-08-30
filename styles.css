@@ -243,6 +243,17 @@ h1, h2, h3 {
 }
 .button:hover { transform: translateY(-2px); }
 .button.primary { background: var(--accent); color: #090b0d; border-color: var(--accent); }
+.button.resume {
+  color: var(--text);
+  border-color: rgba(182,255,74,.42);
+  background: rgba(182,255,74,.055);
+}
+.button.resume:hover,
+.button.resume:focus-visible {
+  color: var(--accent);
+  border-color: rgba(182,255,74,.72);
+  background: rgba(182,255,74,.09);
+}
 .button.ghost { background: rgba(255,255,255,.02); }
 
 .hero-visual {
@@ -572,7 +583,7 @@ h1, h2, h3 {
 }
 .project-link.disabled { cursor: not-allowed; }
 
-.skills { border-top: 1px solid var(--line); }
+.skills { border-top: 0; padding-top: 68px; }
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -706,6 +717,7 @@ footer {
   .menu-button { display: block; }
   .site-header { min-height: 74px; }
   .section { padding: 84px 0; }
+  .skills { padding-top: 52px; }
   .hero { padding-top: 72px; }
   .hero-name { font-size: clamp(50px, 13vw, 76px); }
   .hero-role { font-size: 18px; }
@@ -1307,7 +1319,7 @@ footer {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 42px;
-  padding: 30px 0 34px;
+  padding: 24px 0 22px;
 }
 
 .gd-project-facts {
@@ -2324,8 +2336,8 @@ footer {
   }
 
   .gd-project-bottom {
-    gap: 26px;
-    padding: 26px 0 30px;
+    gap: 22px;
+    padding: 20px 0 22px;
   }
 
   .gd-project-facts {
@@ -3037,5 +3049,187 @@ footer {
   .se-stealth-flow span {
     font-size: 8.5px;
     padding: 7px 8px;
+  }
+}
+
+
+
+
+/* ===== V28 — GetPotion GetMoney / Project 03 polish ===== */
+#getpotion-getmoney {
+  --gp-accent: #f0be58;
+  --gp-accent-rgb: 240, 190, 88;
+}
+
+#getpotion-getmoney .gd-project-kicker,
+#getpotion-getmoney .gd-role-card strong,
+#getpotion-getmoney .gd-thesis > span,
+#getpotion-getmoney .gd-pillars span,
+#getpotion-getmoney .gp-secondary-visual figcaption span,
+#getpotion-getmoney .gd-project-links .gd-link-primary,
+#getpotion-getmoney .gd-project-links a:hover,
+#getpotion-getmoney .gd-project-links a:focus-visible,
+#getpotion-getmoney .gd-project-links a:hover b,
+#getpotion-getmoney .gd-project-links a:focus-visible b {
+  color: var(--gp-accent);
+}
+
+#getpotion-getmoney .gd-project-links .gd-link-primary {
+  background: rgba(var(--gp-accent-rgb), 0.08);
+}
+
+#getpotion-getmoney .gd-project-links a:hover,
+#getpotion-getmoney .gd-project-links a:focus-visible {
+  background: rgba(var(--gp-accent-rgb), 0.08);
+  border-bottom-color: rgba(var(--gp-accent-rgb), 0.34);
+}
+
+.gp-project-cover {
+  min-height: 340px;
+  background: #100d16;
+}
+
+.gp-project-cover .gd-cover-bg {
+  min-height: 340px;
+  object-position: center;
+  transform: scale(1.01);
+  filter: saturate(.94) contrast(1.02) brightness(.56);
+}
+
+.gp-project-cover:hover .gd-cover-bg {
+  transform: scale(1.03);
+  filter: saturate(.98) contrast(1.04) brightness(.62);
+}
+
+.gp-cover-overlay {
+  background:
+    linear-gradient(90deg, rgba(8, 9, 12, .84) 0%, rgba(8, 9, 12, .48) 36%, rgba(8, 9, 12, .22) 72%, rgba(8, 9, 12, .18) 100%),
+    linear-gradient(0deg, rgba(8, 9, 12, .66) 0%, transparent 48%);
+}
+
+.gp-cover-brand {
+  position: absolute;
+  z-index: 3;
+  left: clamp(24px, 4vw, 44px);
+  top: 50%;
+  transform: translateY(-52%);
+  width: min(250px, 22%);
+}
+
+.gp-cover-brand img {
+  width: 100%;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 14px 34px rgba(0, 0, 0, .38));
+}
+
+.gp-cover-brand p {
+  margin: 10px 0 0 5px;
+  color: rgba(240, 190, 88, .88);
+  font-size: 8px;
+  letter-spacing: .18em;
+}
+
+.gp-concept-grid {
+  gap: 48px;
+}
+
+.gp-pillars {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.gp-pillars article {
+  padding: 24px;
+}
+
+.gp-pillars h4 {
+  margin-top: 18px;
+}
+
+.gp-pillars p {
+  font-size: 11.5px;
+  line-height: 1.7;
+}
+
+.gp-secondary-visual {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-top: 0;
+  background: rgba(255, 255, 255, 0.01);
+}
+
+.gp-secondary-visual img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  object-position: center;
+  background: #08090c;
+  image-rendering: auto;
+}
+
+.gp-secondary-visual figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 12px 16px;
+  border-top: 0;
+}
+
+.gp-secondary-visual figcaption span {
+  font-size: 9px;
+  letter-spacing: .14em;
+}
+
+.gp-secondary-visual figcaption small {
+  color: var(--muted);
+  font-size: 10.5px;
+}
+
+.gp-project-links {
+  grid-template-columns: 1fr;
+}
+
+.gp-project-links a:nth-child(odd) {
+  border-right: 0;
+}
+
+@media (max-width: 980px) {
+  .gp-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .gp-secondary-visual figcaption {
+    display: block;
+  }
+
+  .gp-secondary-visual figcaption small {
+    display: block;
+    margin-top: 5px;
+  }
+}
+
+@media (max-width: 720px) {
+  .gp-project-cover {
+    min-height: 290px;
+  }
+
+  .gp-project-cover .gd-cover-bg {
+    min-height: 290px;
+  }
+
+  .gp-cover-brand {
+    left: 14px;
+    width: min(190px, 58%);
+  }
+
+  .gp-cover-brand p {
+    font-size: 6.5px;
+  }
+
+  .gp-secondary-visual img {
+    aspect-ratio: auto;
   }
 }

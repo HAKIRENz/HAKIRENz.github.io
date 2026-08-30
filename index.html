@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=34" />
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
@@ -54,12 +54,13 @@
             I DESIGN <span>PLAYABLE EXPERIENCES.</span>
           </p>
           <p class="hero-description">
-            Recent Game Design graduate focused on co-op puzzles, gameplay systems, and level design.
-            I turn ideas into clear mechanics, then refine them through rapid prototyping and playtesting.
+            I turn gameplay ideas into clear, engaging experiences through systems design,
+            level design, and iteration.
           </p>
 
           <div class="hero-actions">
             <a class="button primary" href="#projects">View Projects <span>↘</span></a>
+            <a class="button resume" href="assets/Sorawit_Wanitworanan_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume <span>↗</span></a>
             <a class="button ghost" href="#contact">Contact Me</a>
           </div>
         </div>
@@ -127,8 +128,8 @@
       <div class="about-grid">
         <div class="about-statement reveal">
           <p>
-            I design co-op puzzles around <em>communication, shared responsibility,
-            and clear feedback</em> so both players always have a meaningful role.
+            I design gameplay around <em>clear goals, meaningful decisions, and feedback</em>
+            that helps players understand what matters.
           </p>
         </div>
 
@@ -137,12 +138,11 @@
             <img src="profile-photo.jpg" alt="Portrait of Sorawit Wanitworanan">
           </div>
           <p>
-            I'm a Game Design graduate focused on co-op puzzles, communication-driven mechanics,
-            and clear player guidance.
+            I'm a Game Design graduate interested in gameplay systems, level design, and player experience.
           </p>
           <p>
-            I design puzzles that give both players an active role, then use prototyping and
-            playtesting to improve clarity, pacing, and feel.
+            I enjoy developing ideas into playable mechanics, working closely with programmers and artists,
+            and using playtesting to improve clarity, pacing, and overall game feel.
           </p>
 
           <div class="quick-facts">
@@ -423,34 +423,95 @@
 
         </article>
 
-        <article class="project-card reveal">
-          <div class="project-visual project-visual-three">
-            <div class="visual-label">PROJECT 03 / PLACEHOLDER</div>
-            <div class="pacing-diagram" aria-hidden="true">
-              <span style="--h:32%"></span>
-              <span style="--h:48%"></span>
-              <span style="--h:38%"></span>
-              <span style="--h:66%"></span>
-              <span style="--h:54%"></span>
-              <span style="--h:84%"></span>
-              <span style="--h:64%"></span>
-              <span style="--h:100%"></span>
-            </div>
-            <span class="visual-caption">PACING / DIFFICULTY CURVE</span>
+        <article class="gd-project gp-project reveal" id="getpotion-getmoney">
+          <div class="gd-project-topline">
+            <span>03 / MINI THESIS PROJECT</span>
+            <span>2025 · UNITY · POTION SHOP MANAGEMENT</span>
           </div>
 
-          <div class="project-content">
-            <div class="project-meta">
-              <span>LEVEL DESIGN</span>
-              <span>PLAYER EXPERIENCE</span>
+          <div class="gd-project-title-row">
+            <div>
+              <p class="gd-project-kicker">TIME MANAGEMENT / SHOP MANAGEMENT</p>
+              <h3>GETPOTION GETMONEY</h3>
+              <p class="gd-project-subtitle">Serve fast. Combo smart. Hit the goal.</p>
             </div>
-            <h3>LEVEL DESIGN STUDY</h3>
-            <p>
-              A future level breakdown focused on flow, challenge structure, and iteration.
-            </p>
-            <button class="project-link disabled" type="button" disabled>
-              DETAILS COMING SOON
-            </button>
+
+            <div class="gd-role-card">
+              <span>MY ROLE</span>
+              <strong>GAME DESIGNER</strong>
+              <small>Gameplay · Balance · Item Design</small>
+            </div>
+          </div>
+
+          <div class="gd-project-cover gp-project-cover">
+            <img class="gd-cover-bg" src="assets/getpotion-forest-bg.png" alt="GetPotion GetMoney illustrated forest background with potion shop cabin">
+            <div class="gd-cover-overlay gp-cover-overlay" aria-hidden="true"></div>
+
+            <div class="gp-cover-brand">
+              <img src="assets/getpotion-logo.png" alt="GetPotion GetMoney logo">
+              <p>ORDERS · COMBO · GOAL</p>
+            </div>
+
+            <div class="gd-cover-meta">
+              <span>TIME MANAGEMENT</span>
+              <span>GAMEPLAY DESIGN</span>
+              <span>ECONOMY BALANCE</span>
+              <span>ITEM SYSTEM</span>
+            </div>
+
+            <div class="gd-cover-index">03 / MINI THESIS PROJECT</div>
+          </div>
+
+          <div class="gd-project-idea gp-concept-grid">
+            <div class="gd-thesis">
+              <span>GAME CONCEPT</span>
+              <h4>Run the potion shop under time pressure.</h4>
+              <p>
+                Take customer orders, craft the requested potions, and earn enough money before time runs out to clear the day.
+              </p>
+            </div>
+
+            <div class="gd-pillars gp-pillars">
+              <article>
+                <span>STATION 01</span>
+                <h4>Basic Potions</h4>
+                <p>Standard colored potions for the main order flow and quick everyday customer requests.</p>
+              </article>
+
+              <article>
+                <span>STATION 02</span>
+                <h4>Special Potions</h4>
+                <p>Special potions with extra value and more complexity, adding variety to customer demand.</p>
+              </article>
+
+              <article>
+                <span>WIN CONDITION</span>
+                <h4>Goal & Combo</h4>
+                <p>Reach the money target before time ends. Combos help increase earnings and push the player into the next day.</p>
+              </article>
+            </div>
+          </div>
+
+          <figure class="gp-secondary-visual">
+            <img src="assets/getpotion-customer-v3.jpg" alt="GetPotion GetMoney gameplay showing customers and potion orders">
+            <figcaption>
+              <span>CUSTOMER ORDERS</span>
+              <small>Different customers, different patience, and faster decision-making.</small>
+            </figcaption>
+          </figure>
+
+          <div class="gd-project-bottom">
+            <div class="gd-project-facts">
+              <div><span>TEAM</span><strong>3 Members</strong></div>
+              <div><span>DESIGN FOCUS</span><strong>Gameplay Design · Balancing · Item System</strong></div>
+              <div><span>PLATFORM</span><strong>PC / Windows</strong></div>
+            </div>
+
+            <nav class="gd-project-links gp-project-links" aria-label="GetPotion GetMoney project links">
+              <a class="gd-link-primary" href="https://youtu.be/ubjleCKkU8M" target="_blank" rel="noopener noreferrer">
+                Watch Gameplay <b>↗</b>
+              </a>
+            </nav>
           </div>
         </article>
       </div>
@@ -521,7 +582,7 @@
         <div class="contact-content reveal">
           <p>
             Seeking entry-level Game Design or Level Design roles where I can contribute to
-            gameplay, co-op puzzles, prototyping, and playtesting.
+            gameplay systems, level design, prototyping, and playtesting.
           </p>
 
           <div class="contact-links">
@@ -535,9 +596,9 @@
               <strong>HAKIREN — itch.io</strong>
               <b>↗</b>
             </a>
-            <a href="#" aria-label="Resume placeholder">
+            <a href="assets/Sorawit_Wanitworanan_Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Sorawit Wanitworanan resume">
               <span>RESUME</span>
-              <strong>Add Resume later</strong>
+              <strong>View Resume</strong>
               <b>↗</b>
             </a>
           </div>
@@ -548,9 +609,9 @@
 
   <footer>
     <span>© <span id="year"></span> SORAWIT WANITWORANAN</span>
-    <span>DESIGNED FOR GAME DESIGN</span>
+    <span>GAME DESIGNER · THAILAND</span>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=34"></script>
 </body>
 </html>
