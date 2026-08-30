@@ -2508,3 +2508,534 @@ footer {
     grid-template-columns: 1fr auto;
   }
 }
+
+
+/* ===== V22 Silent Extraction Project 02 ===== */
+.se-project {
+  --se-red: #c51419;
+  --se-red-bright: #ef3138;
+}
+
+.se-project .gd-project-kicker,
+.se-project .gd-thesis > span,
+.se-project .gd-pillars span {
+  color: var(--se-red-bright);
+}
+
+.se-project .gd-role-card strong {
+  color: var(--text);
+}
+
+.se-project-cover {
+  background: #070708;
+}
+
+.se-project-cover .gd-cover-bg {
+  object-position: center 46%;
+  filter: saturate(.88) contrast(1.08) brightness(.6);
+}
+
+.se-cover-overlay {
+  background:
+    linear-gradient(90deg, rgba(4,4,5,.94) 0%, rgba(4,4,5,.76) 28%, rgba(4,4,5,.18) 67%, rgba(4,4,5,.24) 100%),
+    linear-gradient(0deg, rgba(4,4,5,.78) 0%, transparent 42%);
+}
+
+.se-cover-brand {
+  position: absolute;
+  z-index: 3;
+  left: 30px;
+  top: 50%;
+  transform: translateY(-54%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.se-logo-window {
+  width: 112px;
+  height: 138px;
+  display: grid;
+  place-items: center;
+  overflow: visible;
+}
+
+.se-logo-window img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.se-cover-brand strong {
+  display: block;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(29px, 3.6vw, 52px);
+  line-height: .84;
+  letter-spacing: -.055em;
+  color: #fff;
+}
+
+.se-cover-brand p {
+  margin: 14px 0 0;
+  color: rgba(255,255,255,.62);
+  font-size: 8px;
+  letter-spacing: .16em;
+}
+
+.se-project .gd-cover-meta span {
+  border-color: rgba(197,20,25,.34);
+  background: rgba(6,6,7,.56);
+}
+
+.se-project-idea {
+  border-bottom: 0;
+}
+
+.se-act-summary article {
+  position: relative;
+  overflow: hidden;
+}
+
+.se-act-summary article::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 42px;
+  height: 1px;
+  background: var(--se-red-bright);
+}
+
+.se-level-work {
+  scroll-margin-top: 90px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 34px 0 0;
+}
+
+.se-level-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: baseline;
+  padding-bottom: 24px;
+}
+
+.se-level-heading span {
+  color: var(--se-red-bright);
+  font-size: 9px;
+  letter-spacing: .15em;
+}
+
+.se-level-heading strong {
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: .13em;
+  font-weight: 500;
+}
+
+.se-act-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.se-act-grid > article {
+  background:
+    linear-gradient(135deg, rgba(197,20,25,.035), transparent 48%),
+    var(--bg);
+  padding: 30px;
+}
+
+.se-act-head {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.se-act-head > span {
+  color: var(--se-red-bright);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 13px;
+  padding-top: 4px;
+}
+
+.se-act-head small {
+  display: block;
+  color: var(--muted);
+  font-size: 8px;
+  letter-spacing: .14em;
+}
+
+.se-act-head h4 {
+  margin: 5px 0 0;
+  font-size: 21px;
+  letter-spacing: -.025em;
+}
+
+.se-act-grid article > p {
+  margin: 22px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  max-width: 560px;
+}
+
+.se-flow-line {
+  margin-top: 26px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.se-flow-line span {
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  color: #c9cdd3;
+  font-size: 8px;
+  letter-spacing: .09em;
+  background: rgba(255,255,255,.015);
+}
+
+.se-flow-line b {
+  color: var(--se-red-bright);
+  font-weight: 400;
+  font-size: 9px;
+}
+
+.se-stealth-strip {
+  display: grid;
+  grid-template-columns: .75fr 1.25fr;
+  gap: 34px;
+  align-items: center;
+  padding: 28px 0 32px;
+}
+
+.se-stealth-strip > div:first-child > span {
+  color: var(--se-red-bright);
+  font-size: 9px;
+  letter-spacing: .14em;
+}
+
+.se-stealth-strip p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.se-stealth-flow {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.se-stealth-flow span {
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  font-size: 8px;
+  letter-spacing: .085em;
+  color: #c9cdd3;
+}
+
+.se-stealth-flow b {
+  color: var(--se-red-bright);
+  font-size: 9px;
+  font-weight: 400;
+}
+
+.gd-project-link-disabled {
+  min-height: 64px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  color: rgba(199,204,211,.38);
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: .025em;
+  background: rgba(255,255,255,.006);
+  cursor: not-allowed;
+}
+
+.gd-project-link-disabled b {
+  font-size: 8px;
+  letter-spacing: .13em;
+  color: rgba(255,255,255,.24);
+}
+
+@media (max-width: 980px) {
+  .se-cover-brand {
+    left: 24px;
+  }
+
+  .se-stealth-strip {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .se-stealth-flow {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 720px) {
+  .se-project-cover .gd-cover-bg {
+    object-position: 58% center;
+  }
+
+  .se-cover-overlay {
+    background:
+      linear-gradient(90deg, rgba(4,4,5,.92) 0%, rgba(4,4,5,.65) 48%, rgba(4,4,5,.18) 100%),
+      linear-gradient(0deg, rgba(4,4,5,.83) 0%, transparent 55%);
+  }
+
+  .se-cover-brand {
+    left: 14px;
+    right: 14px;
+    top: 48%;
+    gap: 10px;
+  }
+
+  .se-logo-window {
+    width: 82px;
+    height: 104px;
+    flex: 0 0 auto;
+  }
+
+  .se-cover-brand strong {
+    font-size: clamp(25px, 8.8vw, 38px);
+  }
+
+  .se-cover-brand p {
+    margin-top: 9px;
+    font-size: 6.5px;
+  }
+
+  .se-level-work {
+    padding-top: 26px;
+  }
+
+  .se-level-heading {
+    display: block;
+    padding-bottom: 18px;
+  }
+
+  .se-level-heading strong {
+    display: block;
+    margin-top: 7px;
+  }
+
+  .se-act-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .se-act-grid > article {
+    padding: 22px 18px;
+  }
+
+  .se-act-head h4 {
+    font-size: 19px;
+  }
+
+  .se-flow-line {
+    gap: 6px;
+    margin-top: 20px;
+  }
+
+  .se-flow-line span {
+    font-size: 7px;
+    padding: 6px 7px;
+  }
+
+  .se-stealth-strip {
+    padding: 24px 0 28px;
+  }
+
+  .se-stealth-flow {
+    gap: 6px;
+  }
+
+  .se-stealth-flow span {
+    font-size: 7px;
+    padding: 7px 8px;
+  }
+
+  .gd-project-link-disabled {
+    min-height: 58px;
+    padding: 0 14px;
+    font-size: 13px;
+  }
+}
+
+
+/* ===== V23 Silent Extraction link + logo fixes ===== */
+.se-project .gd-project-bottom {
+  border-bottom: 0;
+}
+
+.se-project .se-level-work {
+  margin-top: 8px;
+  scroll-margin-top: 96px;
+  transition: border-color .35s ease, background-color .35s ease;
+}
+
+.se-project .se-level-work:target {
+  border-top-color: rgba(239, 49, 56, .72);
+  background:
+    linear-gradient(180deg, rgba(239,49,56,.045), transparent 150px);
+}
+
+.se-level-link b {
+  color: var(--accent);
+  font-size: 15px;
+}
+
+@media (max-width: 720px) {
+  .se-project .se-level-work {
+    scroll-margin-top: 78px;
+  }
+}
+
+
+/* ===== V24 — Project typography readability + Silent role polish ===== */
+
+/* Project micro-copy: slightly larger, easier to scan */
+.gd-project-topline {
+  font-size: 10.5px;
+}
+
+.gd-project-kicker {
+  font-size: 11.5px;
+}
+
+.gd-role-card span {
+  font-size: 10.5px;
+}
+
+.gd-role-card small {
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+/* Together in the Void chapter progression */
+.gd-progression span {
+  font-size: 10.5px;
+}
+
+.gd-progression strong {
+  font-size: 16px;
+}
+
+.gd-progression small {
+  margin-top: 10px;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+/* Project facts */
+.gd-project-facts span {
+  font-size: 9.5px;
+}
+
+.gd-project-facts strong {
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+/* Silent Extraction uses its own red accent consistently */
+.se-project .gd-role-card strong {
+  color: var(--se-red-bright);
+}
+
+/* Silent Extraction micro-copy */
+.se-level-heading span,
+.se-level-heading strong,
+.se-stealth-strip > div:first-child > span {
+  font-size: 10.5px;
+}
+
+.se-act-head small {
+  font-size: 9.5px;
+}
+
+.se-act-grid article > p,
+.se-stealth-strip p {
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.se-flow-line span,
+.se-stealth-flow span {
+  font-size: 9.5px;
+  line-height: 1.3;
+}
+
+.se-flow-line b,
+.se-stealth-flow b {
+  font-size: 11px;
+}
+
+@media (max-width: 720px) {
+  .gd-project-topline {
+    font-size: 9.5px;
+  }
+
+  .gd-project-kicker {
+    font-size: 10.5px;
+  }
+
+  .gd-role-card span {
+    font-size: 10px;
+  }
+
+  .gd-role-card small {
+    font-size: 11.5px;
+  }
+
+  .gd-progression span {
+    font-size: 10px;
+  }
+
+  .gd-progression strong {
+    font-size: 16px;
+  }
+
+  .gd-progression small {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .gd-project-facts span {
+    font-size: 9px;
+  }
+
+  .gd-project-facts strong {
+    font-size: 12px;
+  }
+
+  .se-level-heading span,
+  .se-level-heading strong,
+  .se-stealth-strip > div:first-child > span {
+    font-size: 9.5px;
+  }
+
+  .se-act-head small {
+    font-size: 9px;
+  }
+
+  .se-act-grid article > p,
+  .se-stealth-strip p {
+    font-size: 12px;
+  }
+
+  .se-flow-line span,
+  .se-stealth-flow span {
+    font-size: 8.5px;
+    padding: 7px 8px;
+  }
+}
