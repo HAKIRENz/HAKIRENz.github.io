@@ -3236,3 +3236,28 @@ footer {
     aspect-ratio: auto;
   }
 }
+
+/* Together in the Void showcase recognition */
+.gd-agts-badge {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 12px;
+  padding: 7px 11px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.gd-agts-badge:hover,
+.gd-agts-badge:focus-visible {
+  text-decoration: underline;
+}
+
+.gd-agts-badge:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
